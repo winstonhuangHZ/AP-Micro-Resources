@@ -76,3 +76,14 @@ python3 scripts/update_indexes.py
 - 使用 OpenStax、CORE Econ 和 MIT OCW 资料时保留原始署名和许可证说明。
 
 英文 README 是项目主文档；本文件作为中文辅助说明，项目结构和更新流程以英文 README 为准。
+
+
+## 支持项目
+
+如果这些资料对您有帮助，欢迎自愿支持我整理与制作教学资源。
+
+![Bitcoin 打赏二维码](assets/bitcoin-support.png)
+
+Bitcoin 地址：`bc1qefmn3yq5gyyjq38yxhln34adcv46wmsx4ervvs`
+
+[使用 Bitcoin 钱包打赏](bitcoin:bc1qefmn3yq5gyyjq38yxhln34adcv46wmsx4ervvs)

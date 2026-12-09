@@ -82,3 +82,14 @@ This repository prioritizes official and clearly licensed material.
 ## Project language
 
 English is the primary project README and navigation language. The Chinese version is maintained as a companion translation and links back here for the canonical project structure and update workflow.
+
+
+## Support my work
+
+If you find this collection useful, you can support my work on organizing and creating these materials with Bitcoin.
+
+![Bitcoin donation QR code](assets/bitcoin-support.png)
+
+Bitcoin address: `bc1qefmn3yq5gyyjq38yxhln34adcv46wmsx4ervvs`
+
+[Donate with a Bitcoin wallet](bitcoin:bc1qefmn3yq5gyyjq38yxhln34adcv46wmsx4ervvs)
