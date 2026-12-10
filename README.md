@@ -93,3 +93,11 @@ If you find this collection useful, you can support my work on organizing and cr
 Bitcoin address: `bc1qefmn3yq5gyyjq38yxhln34adcv46wmsx4ervvs`
 
 [Donate with a Bitcoin wallet](bitcoin:bc1qefmn3yq5gyyjq38yxhln34adcv46wmsx4ervvs)
+
+### Lightning donations
+
+Lightning address: `differentash6562@cake.cash`
+
+![Lightning donation QR code](assets/lightning-support.png)
+
+[Donate with a Lightning wallet](lightning:lnurl1dp68gurn8ghj7cmpddjjucmpwd5z7tnhv4kxctttdehhwm30d3h82unvwqhkg6txvejhyetww3shx6pkx5mrysx58r5)
